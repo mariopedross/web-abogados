@@ -1,0 +1,161 @@
+[
+  {
+    "id": 1,
+    "nombre": "as",
+    "telefono": "sd",
+    "descripcion": "asd",
+    "fecha": "2026-03-19T00:46:26.767Z",
+    "estado": "nuevo",
+    "notas": "Prueba"
+  },
+  {
+    "id": 2,
+    "nombre": "mario",
+    "telefono": "prueba",
+    "descripcion": "saddad",
+    "fecha": "2026-03-19T00:47:06.919Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 3,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "descripcion": "sz",
+    "fecha": "2026-03-19T01:03:52.392Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 4,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "descripcion": "Mara tonta",
+    "fecha": "2026-03-20T00:34:13.549Z",
+    "estado": "contactado",
+    "notas": "mara"
+  },
+  {
+    "id": 5,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "descripcion": "Prueba hoy",
+    "fecha": "2026-03-23T23:09:57.413Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 6,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:01.464Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 7,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:02.003Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 8,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:02.162Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 9,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:02.327Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 10,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:02.497Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 11,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:02.672Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 12,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:03.740Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 13,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:04.196Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 14,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:05.408Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 15,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:05.901Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 16,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:06.543Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 17,
+    "nombre": "mario",
+    "telefono": "622927352",
+    "fecha": "2026-03-25T00:16:06.807Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 18,
+    "nombre": "mario",
+    "telefono": "6229273555",
+    "descripcion": "z",
+    "fecha": "2026-03-25T00:19:16.862Z",
+    "estado": "nuevo",
+    "notas": ""
+  },
+  {
+    "id": 19,
+    "nombre": "mario",
+    "telefono": "6229273555",
+    "descripcion": "as",
+    "fecha": "2026-03-25T00:27:18.133Z",
+    "estado": "nuevo",
+    "notas": ""
+  }
+]
